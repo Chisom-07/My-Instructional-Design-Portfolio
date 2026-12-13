@@ -1,367 +1,1121 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Ruth Ayogu | Learning Specialist, Learning Analytics &amp; eLearning</title>
+<title>Ruth Ayogu | Learning Specialist, eLearning &amp; EdTech</title>
 <meta name="description" content="Ruth Ayogu is a learning specialist in Lagos, Nigeria. She diagnoses learning gaps, builds data dashboards and designs eLearning and learning tools for K–12 and EdTech teams." />
 <link rel="canonical" href="https://ruthayogu.me/" />
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Ruth Ayogu | Learning Specialist, Learning Analytics &amp; eLearning" />
-<meta property="og:description" content="Diagnostic remediation, learning analytics and eLearning development. See the case studies and the learning tools I've built." />
-<meta property="og:url" content="https://ruthayogu.me/" />
-<meta name="twitter:card" content="summary" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0a0a'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='700' text-anchor='middle' fill='%23c9a84c'%3ER%3C/text%3E%3C/svg%3E" />
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Ruth Ayogu","url":"https://ruthayogu.me/","jobTitle":"Learning Specialist","sameAs":["https://linkedin.com/in/ruth-ayogu","https://github.com/Chisom-07"],"knowsAbout":["Learning analytics","Diagnostic assessment","Academic intervention","eLearning development","Educational technology"]}
-</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0a'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-style='italic' font-weight='700' text-anchor='middle' fill='%23d83a7e'%3ER%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Open+Sans:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet" />
-<script>document.documentElement.className='js';</script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
 <style>
-:root{--black:#0a0a0a;--deep:#111;--mid:#1c1c1c;--line:#2a2a2a;--muted:#8a8478;--cream:#e8e0d0;--white:#f5f2ec;--gold:#c9a84c;--gold-light:#e0bf7a;--gold-dim:rgba(201,168,76,.12);--body:#b0a898;--r:3px;--nav:72px}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;font-size:16px;scroll-padding-top:var(--nav)}
-body{background:var(--black);color:var(--cream);font-family:'Open Sans',sans-serif;font-weight:300;line-height:1.7;overflow-x:hidden}
-img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
-h1,h2,h3,h4{font-family:'Montserrat',sans-serif;font-weight:900;letter-spacing:-.02em;line-height:1.1}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.label{font-family:'Montserrat',sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
-section{padding:8rem 5vw}.inner{max-width:1200px;margin:0 auto}
-.gold-line{width:48px;height:3px;background:var(--gold);margin:.8rem 0 1.5rem}
-em{color:var(--gold);font-style:normal}
-.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:var(--black);padding:.6rem 1rem;z-index:200}.skip:focus{left:0}
-/* nav */
-nav{position:fixed;top:0;left:0;right:0;z-index:100;height:var(--nav);display:flex;align-items:center;justify-content:space-between;padding:0 5vw;background:rgba(10,10,10,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);transition:border-color .3s}
-.logo{font-family:'Montserrat',sans-serif;font-weight:900;font-size:1.1rem;color:var(--white)}.logo span{color:var(--gold)}
-.nav-links{display:flex;gap:2.5rem;align-items:center}
-.nav-links a{font-family:'Montserrat',sans-serif;font-size:.74rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--body);transition:color .2s}
-.nav-links a:hover{color:var(--gold)}
-.nav-links .nav-cta{padding:.5rem 1.4rem;border:1px solid var(--gold);color:var(--gold);border-radius:var(--r)}
-.nav-links .nav-cta:hover{background:var(--gold);color:var(--black)}
-.burger{display:none;background:none;border:0;flex-direction:column;gap:5px;cursor:pointer;padding:6px}
-.burger span{display:block;width:24px;height:2px;background:var(--cream);transition:.3s}
-.mnav{display:none}
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:.5rem;font-family:'Montserrat',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.85rem 1.8rem;border-radius:var(--r);transition:.25s;cursor:pointer;border:1px solid transparent}
-.btn-primary{background:var(--gold);color:var(--black)}.btn-primary:hover{background:var(--gold-light)}
-.btn-outline{border-color:var(--line);color:var(--cream)}.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
-.btn-sm{font-size:.7rem;padding:.7rem 1.2rem}
-/* hero */
-#hero{min-height:100vh;display:flex;align-items:center;padding-top:calc(var(--nav) + 4rem);padding-bottom:6rem}
-.hero-grid{display:grid;grid-template-columns:1fr 400px;gap:5rem;align-items:center;max-width:1200px;margin:0 auto;width:100%}
-.avail{display:inline-flex;align-items:center;gap:.6rem;margin-bottom:2rem;font-family:'Montserrat',sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--body)}
-.pulse{width:8px;height:8px;border-radius:50%;background:#4caf76;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(76,175,118,.6)}50%{box-shadow:0 0 0 6px rgba(76,175,118,0)}}
-.hero h1,.hero-headline{font-size:clamp(2.6rem,5.2vw,4.6rem);color:var(--white);margin-bottom:1.5rem}
-.hero-sub{font-size:1.05rem;color:var(--body);max-width:540px;margin-bottom:2.5rem;line-height:1.8}
-.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:3.5rem}
-.stats{display:flex;gap:3rem;padding-top:2.5rem;border-top:1px solid var(--line)}
-.stat-num{font-family:'Montserrat',sans-serif;font-size:1.9rem;font-weight:900;color:var(--gold)}
-.stat-label{font-size:.78rem;color:var(--muted)}
-.hero-card{background:var(--deep);border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.hero-card-img{aspect-ratio:4/4.2;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 60% 40%,rgba(201,168,76,.16) 0%,transparent 65%),#141414}
-.avatar{width:120px;height:120px;border-radius:50%;background:var(--gold-dim);border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:2.5rem;font-weight:900;color:var(--gold)}
-.hero-card-info{padding:1.4rem;display:flex;flex-direction:column;gap:.8rem}
-.hero-card-name{font-family:'Montserrat',sans-serif;font-weight:900;font-size:1.05rem;color:var(--white)}
-.hero-card-role{font-size:.8rem;color:var(--gold);font-family:'Montserrat',sans-serif;font-weight:600}
-.chips{display:flex;flex-wrap:wrap;gap:.4rem}
-.chip{font-size:.68rem;font-family:'Montserrat',sans-serif;font-weight:700;letter-spacing:.06em;padding:.3rem .7rem;background:var(--gold-dim);border:1px solid rgba(201,168,76,.2);color:var(--gold-light);border-radius:2px}
-/* about */
-#about,#skills{background:var(--deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.about-grid{display:grid;grid-template-columns:300px 1fr;gap:5rem;align-items:start}
-.about-grid h2{font-size:clamp(2rem,3vw,2.8rem);color:var(--white)}
-.about-main p{font-size:1.02rem;color:var(--body);margin-bottom:1.4rem;line-height:1.85;max-width:68ch}
-.about-main strong{color:var(--cream);font-weight:600}
-.strengths{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
-.strength{padding:1.2rem;background:var(--mid);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:var(--r)}
-.strength h3{font-size:.85rem;font-weight:700;color:var(--cream);margin-bottom:.3rem}
-.strength p{font-size:.82rem;color:var(--muted);margin:0;line-height:1.5}
-/* section heads */
-.head{margin-bottom:3.5rem;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem}
-.head h2{font-size:clamp(2rem,3.5vw,3rem);color:var(--white)}
-.head p{font-size:.88rem;color:var(--muted);max-width:320px;line-height:1.6}
-/* projects */
-.projects{display:flex;flex-direction:column;gap:3rem}
-.card{display:grid;grid-template-columns:1fr 1fr;background:var(--deep);border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:border-color .3s}
-.card:hover{border-color:var(--gold)}
-.card:nth-child(even) .visual{order:2}
-.visual{min-height:300px;background:#141414;position:relative;overflow:hidden}
-.visual img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-.content{padding:2.5rem;display:flex;flex-direction:column;justify-content:space-between;gap:1.5rem}
-.kicker{font-family:'Montserrat',sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:.8rem}
-.title{font-size:1.4rem;color:var(--white);margin-bottom:1.4rem}
-.case{display:flex;flex-direction:column;gap:1.1rem;margin-bottom:1.6rem}
-.case h4{font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:.25rem}
-.case p{font-size:.88rem;color:var(--body);line-height:1.65}.case .win{color:#7dca9a}
-.tags{display:flex;flex-wrap:wrap;gap:.4rem}
-.tag{font-family:'Montserrat',sans-serif;font-size:.66rem;font-weight:700;letter-spacing:.06em;padding:.28rem .65rem;background:var(--mid);border:1px solid var(--line);color:var(--body);border-radius:2px}
-.actions{display:flex;gap:.7rem;flex-wrap:wrap}
-/* tools */
-.tools{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
-.tool{background:var(--deep);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:6px;padding:2.2rem;display:flex;flex-direction:column;gap:1rem}
-.tool h3{font-size:1.3rem;color:var(--white)}.tool p{font-size:.92rem;color:var(--body);line-height:1.7}
-.tool .actions{margin-top:auto;padding-top:.5rem}
-/* skills */
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
-.group{background:var(--mid);border:1px solid var(--line);border-radius:6px;padding:2rem}
-.group h3{font-size:1rem;font-weight:700;color:var(--white);margin-bottom:1.2rem}
-.skill{font-family:'Montserrat',sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.04em;padding:.45rem .85rem;background:var(--deep);border:1px solid var(--line);color:var(--body);border-radius:2px}
-.skill.hl{background:var(--gold-dim);border-color:rgba(201,168,76,.3);color:var(--gold-light)}
-/* process */
-.process-head{margin-bottom:4rem}.process-head h2{font-size:clamp(2rem,3.5vw,3rem);color:var(--white)}
-.process-head p{font-size:.95rem;color:var(--body);max-width:520px;margin-top:.8rem}
-.steps{display:grid;grid-template-columns:repeat(5,1fr);position:relative;list-style:none}
-.steps::before{content:'';position:absolute;top:22px;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,var(--gold),var(--gold),transparent);opacity:.3}
-.step{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 1rem}
-.circle{width:44px;height:44px;border-radius:50%;background:var(--mid);border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:.75rem;font-weight:900;color:var(--gold);margin-bottom:1.5rem;position:relative;z-index:1}
-.step h3{font-size:.85rem;font-weight:700;color:var(--cream);margin-bottom:.6rem}
-.step p{font-size:.8rem;color:var(--muted);line-height:1.55}
-/* contact */
-#contact{background:var(--deep);border-top:1px solid var(--line)}
-.contact{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
-.contact h2{font-size:clamp(2rem,3.5vw,3.2rem);color:var(--white);margin-bottom:1rem}
-.contact p{font-size:.98rem;color:var(--body);line-height:1.75;max-width:420px}
-.links{display:flex;flex-direction:column;gap:1rem}
-.link{display:flex;align-items:center;gap:1rem;padding:1.2rem 1.4rem;background:var(--mid);border:1px solid var(--line);border-radius:var(--r);transition:.25s}
-.link:hover{border-color:var(--gold);background:var(--gold-dim)}
-.link-icon{width:38px;height:38px;background:var(--gold-dim);border:1px solid rgba(201,168,76,.2);border-radius:3px;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-weight:900;font-size:.8rem;color:var(--gold);flex-shrink:0}
-.link-label{font-family:'Montserrat',sans-serif;font-size:.64rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
-.link-value{font-size:.92rem;color:var(--cream)}
-footer{border-top:1px solid var(--line);padding:2rem 5vw;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:.8rem;color:var(--muted)}
-footer span{color:var(--gold)}footer a:hover{color:var(--gold)}
-/* motion: one gentle reveal, only when JS is on */
-.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
-.js .reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pulse{animation:none}.js .reveal{opacity:1;transform:none;transition:none}}
-@media (max-width:1024px){
-.hero-grid,.about-grid,.contact{grid-template-columns:1fr;gap:3rem}.hero-card{max-width:380px}
-.card,.tools{grid-template-columns:1fr}.card:nth-child(even) .visual{order:0}.visual{min-height:220px}
-.skills{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr;gap:2rem}.steps::before{display:none}}
-@media (max-width:768px){
-section{padding:5rem 5vw}.nav-links{display:none}.burger{display:flex}
-.mnav{position:fixed;top:var(--nav);left:0;right:0;bottom:0;background:rgba(10,10,10,.98);z-index:99;flex-direction:column;align-items:center;justify-content:center;gap:2rem}
-.mnav.open{display:flex}.mnav a{font-family:'Montserrat',sans-serif;font-size:1.5rem;font-weight:900;color:var(--white)}
-.strengths,.skills{grid-template-columns:1fr}.steps{grid-template-columns:1fr;gap:1.5rem}
-.step{flex-direction:row;text-align:left;align-items:flex-start;gap:1rem;padding:0}.circle{margin-bottom:0;flex-shrink:0}
-.stats{gap:2rem;flex-wrap:wrap}footer{flex-direction:column;text-align:center}}
-@media (max-width:480px){.hero-btns{flex-direction:column}.btn{justify-content:center}}
+:root {
+  --bg: #09090b;
+  --surface: #111114;
+  --surface-hover: #18181c;
+  --border: #222228;
+  --border-strong: #32323c;
+  --text: #f4f4f6;
+  --text-muted: #9898a6;
+  --text-faint: #646472;
+  --accent: #d83a7e;
+  --accent-soft: rgba(216, 58, 126, 0.14);
+  --green: #3ecf8e;
+  --amber: #f59e0b;
+  --red: #f87171;
+  --dock-bg: rgba(17, 17, 20, 0.88);
+  --blob-op: 0.22;
+}
+
+[data-theme="light"] {
+  --bg: #fafafa;
+  --surface: #ffffff;
+  --surface-hover: #f2f2f5;
+  --border: #e4e4e9;
+  --border-strong: #d0d0d8;
+  --text: #111114;
+  --text-muted: #52525e;
+  --text-faint: #848492;
+  --accent: #d83a7e;
+  --accent-soft: rgba(216, 58, 126, 0.1);
+  --green: #16a34a;
+  --amber: #d97706;
+  --red: #dc2626;
+  --dock-bg: rgba(255, 255, 255, 0.9);
+  --blob-op: 0.14;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 15px; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.25s ease, color 0.25s ease;
+  padding-bottom: 6rem;
+}
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.container { max-width: 740px; margin: 0 auto; padding: 0 1.25rem; }
+
+/* TOP BAR & DUAL-MODE SWITCHER */
+.topbar { display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 0 1.5rem; }
+.mode-switch { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.3rem; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; }
+.mode-pill { position: relative; display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.38rem 0.95rem; border-radius: 999px; font-size: 0.78rem; font-weight: 600; color: var(--text-muted); transition: all 0.2s ease; }
+.mode-pill.active { background: var(--accent); color: #ffffff; }
+.mode-pill.external { border: 1px solid var(--border-strong); color: var(--text); }
+.mode-pill.external:hover { border-color: var(--accent); color: var(--accent); }
+.mode-dot { position: absolute; top: -2px; right: -2px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); border: 2px solid var(--bg); }
+.mode-dot.seen { display: none; }
+
+/* DEVELOPER PILL: soft glow, ring pulse and an occasional buzz until it is clicked */
+.mode-pill { isolation: isolate; }
+@keyframes pillRing {
+  0%   { box-shadow: 0 0 0 0 rgba(216, 58, 126, 0.55); }
+  70%, 100% { box-shadow: 0 0 0 10px rgba(216, 58, 126, 0); }
+}
+@keyframes pillBreath {
+  0%, 100% { opacity: 0.35; transform: scale(0.92); }
+  50%      { opacity: 0.95; transform: scale(1.14); }
+}
+@keyframes pillBuzz {
+  0%, 82%, 100% { transform: translateX(0) rotate(0deg); }
+  85% { transform: translateX(-2px) rotate(-2deg); }
+  88% { transform: translateX(2px) rotate(2deg); }
+  91% { transform: translateX(-2px) rotate(-1.5deg); }
+  94% { transform: translateX(1px) rotate(1deg); }
+}
+@keyframes dotPing {
+  0%   { transform: scale(1); opacity: 0.8; }
+  100% { transform: scale(3.2); opacity: 0; }
+}
+.mode-pill.nudge { animation: pillRing 2.4s ease-out infinite, pillBuzz 4.8s ease-in-out infinite; }
+.mode-pill.nudge::before {
+  content: ''; position: absolute; inset: -7px; border-radius: 999px; z-index: -1;
+  background: radial-gradient(closest-side, rgba(216, 58, 126, 0.7), transparent);
+  filter: blur(9px); animation: pillBreath 2.4s ease-in-out infinite; pointer-events: none;
+}
+.mode-dot::after { content: ''; position: absolute; inset: 0; border-radius: 50%; background: var(--accent); animation: dotPing 1.8s ease-out infinite; }
+
+.theme-btn { width: 36px; height: 36px; border-radius: 10px; background: var(--surface); border: 1px solid var(--border); display: inline-flex; align-items: center; justify-content: center; font-size: 0.95rem; color: var(--text-muted); transition: border-color 0.2s, color 0.2s; }
+.theme-btn:hover { border-color: var(--border-strong); color: var(--text); }
+
+/* HERO */
+.hero { text-align: center; padding: 1.5rem 0 2rem; border-bottom: 1px solid var(--border); }
+.avatar-wrap { position: relative; width: 78px; height: 78px; margin: 0 auto 1rem; }
+.avatar-ring { width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle at 35% 35%, var(--surface-hover), var(--surface)); border: 1px solid var(--border-strong); display: flex; align-items: center; justify-content: center; background-image: radial-gradient(var(--text-faint) 1px, transparent 1px); background-size: 5px 5px; }
+.avatar-initials { background: var(--bg); border: 1px solid var(--border-strong); padding: 0.25rem 0.55rem; border-radius: 999px; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; font-weight: 600; color: var(--text); }
+.status-dot { position: absolute; bottom: 3px; right: 3px; width: 12px; height: 12px; border-radius: 50%; background: var(--green); border: 2.5px solid var(--bg); }
+@keyframes haloBreath { 0%, 100% { opacity: 0.45; transform: scale(0.92); } 50% { opacity: 0.95; transform: scale(1.18); } }
+@keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+.avatar-wrap::before { content: ''; position: absolute; inset: -16px; border-radius: 50%; z-index: 0; background: radial-gradient(closest-side, rgba(216, 58, 126, 0.65), transparent); filter: blur(14px); animation: haloBreath 4.5s ease-in-out infinite; pointer-events: none; }
+.avatar-ring { position: relative; z-index: 1; animation: floaty 6s ease-in-out infinite; }
+.status-dot { z-index: 2; }
+@keyframes heroIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.hero > * { animation: heroIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.hero > :nth-child(2) { animation-delay: 0.08s; }
+.hero > :nth-child(3) { animation-delay: 0.16s; }
+.hero > :nth-child(4) { animation-delay: 0.24s; }
+.hero > :nth-child(5) { animation-delay: 0.32s; }
+.hero > :nth-child(6) { animation-delay: 0.4s; }
+.hl { color: inherit; padding: 0 0.12em; background: linear-gradient(transparent 55%, rgba(216, 58, 126, 0.4) 55%) no-repeat 0 0 / 0% 100%; animation: hlGrow 0.9s ease 1.1s forwards; }
+@keyframes hlGrow { to { background-size: 100% 100%; } }
+.hero-script { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; font-size: clamp(2.8rem, 6vw, 3.6rem); line-height: 1; letter-spacing: -0.02em; color: var(--text); margin-bottom: 0.45rem; }
+.hero-kicker { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-faint); margin-bottom: 0.75rem; }
+.hero-kicker span { color: var(--accent); margin: 0 0.35rem; }
+.hero-tagline { font-size: 0.92rem; color: var(--text-muted); max-width: 470px; margin: 0 auto 1.25rem; }
+.contact-pills { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.75rem; }
+.pill-link { display: inline-flex; align-items: center; gap: 0.42rem; padding: 0.42rem 0.85rem; background: var(--surface); border: 1px solid var(--border); border-radius: 9px; font-size: 0.76rem; font-weight: 500; color: var(--text-muted); transition: all 0.2s ease; }
+.pill-link svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+.pill-link:hover { border-color: var(--accent); color: var(--text); transform: translateY(-1px); }
+.pill-link .arrow { font-size: 0.68rem; color: var(--text-faint); }
+.metrics-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; padding-top: 1.4rem; border-top: 1px solid var(--border); }
+.metric-val { font-size: 1.55rem; font-weight: 700; letter-spacing: -0.03em; color: var(--text); }
+.metric-lbl { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-faint); margin-top: 0.15rem; }
+
+/* SECTIONS */
+.sec { padding: 2rem 0; border-bottom: 1px solid var(--border); }
+.sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1.15rem; flex-wrap: wrap; }
+.sec-title { font-size: 1.15rem; font-weight: 600; letter-spacing: -0.02em; color: var(--text); }
+.sec-sub { font-size: 0.78rem; color: var(--text-faint); max-width: 360px; }
+
+/* ACCORDION ("A SHORT RECORD") */
+.exp-list { display: flex; flex-direction: column; gap: 0.55rem; }
+.exp-item { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; transition: border-color 0.2s ease; }
+.exp-item:hover, .exp-item.open { border-color: var(--border-strong); }
+.exp-trigger { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.85rem 1rem; text-align: left; }
+.exp-left { display: flex; align-items: flex-start; gap: 0.75rem; }
+.exp-num { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--text-faint); padding-top: 0.18rem; }
+.exp-role { font-size: 0.88rem; font-weight: 600; color: var(--text); display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
+.now-badge { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; color: var(--green); display: inline-flex; align-items: center; gap: 0.25rem; }
+.now-badge::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--green); }
+.exp-org { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--text-faint); margin-top: 0.15rem; }
+.exp-toggle-icon { width: 24px; height: 24px; border-radius: 50%; border: 1px solid var(--border); display: inline-flex; align-items: center; justify-content: center; font-size: 0.8rem; color: var(--text-muted); flex-shrink: 0; transition: all 0.2s ease; }
+.exp-item.open .exp-toggle-icon { background: var(--text); color: var(--bg); border-color: var(--text); transform: rotate(45deg); }
+.exp-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.4s cubic-bezier(0.22, 1, 0.36, 1); }
+.exp-item.open .exp-body { grid-template-rows: 1fr; }
+.exp-body > .exp-grid { min-height: 0; overflow: hidden; visibility: hidden; opacity: 0; padding: 0 1rem 0 2.35rem; border-top: 1px dashed transparent; transition: padding 0.4s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease, border-color 0.3s ease, visibility 0s linear 0.4s; }
+.exp-item.open .exp-body > .exp-grid { visibility: visible; opacity: 1; padding-top: 0.85rem; padding-bottom: 1rem; border-top-color: var(--border); transition-delay: 0s; }
+.exp-grid { display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: start; }
+.exp-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.45rem; }
+.exp-bullets li { font-size: 0.8rem; color: var(--text-muted); padding-left: 0.9rem; position: relative; line-height: 1.55; }
+.exp-bullets li::before { content: '—'; position: absolute; left: 0; color: var(--accent); }
+.exp-stack-col { min-width: 115px; }
+.stack-lbl { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-faint); margin-bottom: 0.4rem; }
+.stack-pills { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.stack-pill { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; padding: 0.2rem 0.45rem; background: var(--bg); border: 1px solid var(--border); border-radius: 5px; color: var(--text-muted); }
+.exp-roles { display: flex; flex-direction: column; gap: 1rem; }
+.role-step { border-left: 2px solid var(--border-strong); padding-left: 0.75rem; }
+.role-step:first-child { border-left-color: var(--accent); }
+.role-title { font-size: 0.78rem; font-weight: 600; color: var(--text); margin-bottom: 0.4rem; }
+.role-title span { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 400; color: var(--text-faint); margin-left: 0.4rem; }
+
+/* SELECTED WORK (2x2 GRID) */
+.work-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.85rem; }
+.work-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.2s ease, border-color 0.2s ease; }
+.work-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.work-thumb { height: 126px; background: var(--bg); border-bottom: 1px solid var(--border); position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.work-thumb img { width: 100%; height: 100%; object-fit: cover; opacity: 0.9; }
+.thumb-art { width: 100%; height: 100%; padding: 0.9rem; display: flex; flex-direction: column; justify-content: space-between; background: radial-gradient(circle at 80% 20%, var(--accent-soft), transparent 65%); }
+.thumb-badge { align-self: flex-start; font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; padding: 0.18rem 0.5rem; border-radius: 4px; background: var(--surface); border: 1px solid var(--border); color: var(--accent); }
+.thumb-title { font-family: 'Instrument Serif', Georgia, serif; font-size: 1.35rem; line-height: 1.15; color: var(--text); }
+.work-meta { padding: 0.85rem 0.95rem; display: flex; flex-direction: column; gap: 0.55rem; flex: 1; }
+.work-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem; }
+.work-name { font-size: 0.86rem; font-weight: 600; color: var(--text); }
+.work-hook { font-size: 0.75rem; color: var(--text-muted); margin-top: 0.15rem; line-height: 1.45; }
+.work-arrow { width: 26px; height: 26px; border-radius: 7px; background: var(--bg); border: 1px solid var(--border); display: inline-flex; align-items: center; justify-content: center; font-size: 0.78rem; color: var(--text-muted); flex-shrink: 0; transition: all 0.2s; }
+.work-card:hover .work-arrow { background: var(--accent); border-color: var(--accent); color: #fff; }
+.work-bottom { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-top: auto; padding-top: 0.45rem; border-top: 1px dashed var(--border); }
+.work-tags { display: flex; gap: 0.3rem; flex-wrap: wrap; }
+.work-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; color: var(--text-faint); }
+.work-extra-link { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: var(--accent); font-weight: 500; }
+.work-extra-link:hover { text-decoration: underline; }
+
+/* 3-GROUP LOOPING CREDENTIAL & TOOL DECKS */
+.decks-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.85rem; }
+.deck-group { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 0.9rem; display: flex; flex-direction: column; gap: 0.75rem; }
+.deck-header { display: flex; align-items: center; justify-content: space-between; }
+.deck-heading { font-size: 0.8rem; font-weight: 600; color: var(--text); }
+.deck-counter { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: var(--text-faint); }
+.deck-stage { position: relative; height: 158px; user-select: none; touch-action: pan-y; }
+.deck-card { position: absolute; inset: 0; background: var(--bg); border: 1px solid var(--border-strong); border-radius: 10px; padding: 0.85rem; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease, border-color 0.2s; will-change: transform, opacity; }
+.deck-card:hover { border-color: var(--accent); }
+.deck-card[data-pos="0"] { z-index: 3; transform: translateY(0) scale(1); opacity: 1; }
+.deck-card[data-pos="1"] { z-index: 2; transform: translateY(6px) scale(0.96); opacity: 0.65; pointer-events: none; }
+.deck-card[data-pos="2"] { z-index: 1; transform: translateY(12px) scale(0.92); opacity: 0.32; pointer-events: none; }
+.deck-card[data-pos="hidden"] { z-index: 0; transform: translateY(12px) scale(0.9); opacity: 0; pointer-events: none; }
+.deck-card.fly-out { transform: translateX(115%) rotate(10deg) !important; opacity: 0 !important; }
+.card-issuer { font-family: 'JetBrains Mono', monospace; font-size: 0.6rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+.card-title { font-size: 0.82rem; font-weight: 600; color: var(--text); line-height: 1.35; margin-top: 0.25rem; }
+.card-detail { font-size: 0.72rem; color: var(--text-muted); margin-top: 0.25rem; line-height: 1.4; }
+.card-verify { display: inline-flex; align-items: center; gap: 0.25rem; font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; font-weight: 500; color: var(--text); padding-top: 0.45rem; border-top: 1px dashed var(--border); align-self: flex-start; }
+.card-verify:hover { color: var(--accent); }
+.deck-controls { display: flex; align-items: center; justify-content: space-between; padding-top: 0.2rem; }
+.deck-hint { font-size: 0.66rem; color: var(--text-faint); }
+.deck-next { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 600; padding: 0.28rem 0.65rem; border-radius: 6px; background: var(--bg); border: 1px solid var(--border); color: var(--text); transition: all 0.2s; }
+.deck-next:hover { border-color: var(--accent); color: var(--accent); }
+
+/* DIAGNOSTIC CYCLE STRIP */
+.cycle-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.5rem; }
+.cycle-step { background: var(--surface); border: 1px solid var(--border); border-radius: 9px; padding: 0.7rem 0.65rem; }
+.cycle-num { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: var(--accent); margin-bottom: 0.25rem; }
+.cycle-name { font-size: 0.75rem; font-weight: 600; color: var(--text); margin-bottom: 0.2rem; }
+.cycle-desc { font-size: 0.68rem; color: var(--text-muted); line-height: 1.4; }
+
+/* SHOWCASE PROJECT CARDS (PROJECTS PAGE - MATCHING SCREENSHOT) */
+.showcase-list { display: flex; flex-direction: column; gap: 1.25rem; margin-top: 1.25rem; }
+.showcase-card {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+.showcase-card:hover { border-color: var(--border-strong); }
+.showcase-media {
+  position: relative;
+  min-height: 250px;
+  background: var(--bg);
+  background-image:
+    linear-gradient(45deg, rgba(216,58,126,0.06) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(216,58,126,0.06) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(216,58,126,0.06) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(216,58,126,0.06) 75%);
+  background-size: 28px 28px;
+  background-position: 0 0, 0 14px, 14px -14px, -14px 0;
+  border-right: 1px solid var(--border);
+  padding: 1.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.showcase-frame {
+  width: 100%;
+  height: 100%;
+  min-height: 205px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.38);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.showcase-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.showcase-art { padding: 1.25rem; height: 100%; display: flex; flex-direction: column; justify-content: space-between; background: radial-gradient(circle at 80% 15%, var(--accent-soft), transparent 70%); }
+.showcase-art-title { font-family: 'Instrument Serif', Georgia, serif; font-size: 1.65rem; line-height: 1.15; color: var(--text); }
+.showcase-art-sub { font-size: 0.76rem; color: var(--text-muted); margin-top: 0.4rem; }
+
+.showcase-body { padding: 1.35rem 1.45rem; display: flex; flex-direction: column; }
+.showcase-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; }
+.showcase-title { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.02em; color: var(--text); }
+.status-pill { display: inline-flex; align-items: center; gap: 0.35rem; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); white-space: nowrap; padding-top: 0.2rem; }
+.status-pill::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--green); }
+.status-pill.building::before { background: var(--amber); }
+.showcase-sub { font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem; }
+
+/* TABS INSIDE PROJECT CARD (Description | Features) */
+.sc-tabs { display: inline-flex; align-items: center; gap: 0.25rem; padding: 0.24rem; background: var(--bg); border: 1px solid var(--border); border-radius: 999px; margin: 1rem 0 0.85rem; align-self: flex-start; }
+.sc-tab { padding: 0.3rem 0.82rem; border-radius: 999px; font-size: 0.72rem; font-weight: 600; color: var(--text-muted); transition: all 0.2s; }
+.sc-tab.active { background: var(--surface-hover); color: var(--text); border: 1px solid var(--border-strong); }
+.sc-panel { display: none; font-size: 0.8rem; color: var(--text-muted); line-height: 1.65; }
+.sc-panel.active { display: block; }
+.sc-panel ul { list-style: none; display: flex; flex-direction: column; gap: 0.38rem; }
+.sc-panel li { padding-left: 0.85rem; position: relative; }
+.sc-panel li::before { content: '•'; position: absolute; left: 0; color: var(--accent); }
+
+.showcase-foot { margin-top: auto; padding-top: 1.1rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+.tool-badges { display: flex; align-items: center; gap: 0.35rem; flex-wrap: wrap; }
+.tool-badge { width: 28px; height: 28px; border-radius: 50%; background: var(--bg); border: 1px solid var(--border-strong); display: inline-flex; align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 600; color: var(--text-muted); }
+.sc-actions { display: flex; align-items: center; gap: 0.45rem; }
+.sc-action-btn { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.38rem 0.72rem; border-radius: 999px; background: var(--bg); border: 1px solid var(--border-strong); font-family: 'JetBrains Mono', monospace; font-size: 0.66rem; font-weight: 600; color: var(--text); transition: all 0.2s; }
+.sc-action-btn:hover { border-color: var(--accent); color: var(--accent); }
+.sc-icon-btn { width: 32px; height: 32px; border-radius: 50%; background: var(--bg); border: 1px solid var(--border-strong); display: inline-flex; align-items: center; justify-content: center; color: var(--text-muted); transition: all 0.2s; }
+.sc-icon-btn:hover { border-color: var(--accent); color: var(--accent); }
+.sc-icon-btn svg { width: 15px; height: 15px; stroke: currentColor; fill: none; stroke-width: 1.8; }
+
+/* SCHEMA GRID & OFF THE CLOCK (ABOUT PAGE) */
+.schema-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.65rem; }
+.schema-item { display: flex; align-items: center; gap: 0.65rem; padding: 0.7rem 0.85rem; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; }
+.schema-icon { width: 30px; height: 30px; border-radius: 8px; background: var(--accent-soft); color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.schema-name { font-size: 0.8rem; font-weight: 600; color: var(--text); }
+.schema-cat { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: var(--text-faint); }
+
+.clock-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; }
+.clock-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 0.95rem 1rem; }
+.clock-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 0.25rem; }
+.clock-card h3 { font-size: 0.86rem; font-weight: 600; color: var(--text); margin-bottom: 0.25rem; }
+.clock-card p { font-size: 0.78rem; color: var(--text-muted); line-height: 1.5; }
+
+/* FOOTER */
+.footer { padding: 2rem 0 1rem; display: flex; justify-content: space-between; align-items: flex-end; gap: 1.5rem; flex-wrap: wrap; }
+.footer-thanks { font-size: 0.74rem; color: var(--text-faint); margin-bottom: 0.25rem; }
+.footer-sig { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 2.1rem; line-height: 1; color: var(--text); margin-bottom: 0.45rem; }
+.footer-msg { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.76rem; color: var(--text-muted); border-bottom: 1px dashed var(--border-strong); padding-bottom: 0.15rem; transition: color 0.2s, border-color 0.2s; }
+.footer-msg:hover { color: var(--accent); border-color: var(--accent); }
+.footer-meta { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--text-faint); margin-top: 0.85rem; }
+.footer-right { display: flex; flex-direction: column; align-items: flex-end; gap: 0.7rem; }
+.footer-icons { display: flex; gap: 0.45rem; }
+.icon-btn { width: 34px; height: 34px; border-radius: 50%; background: var(--surface); border: 1px solid var(--border); display: inline-flex; align-items: center; justify-content: center; color: var(--text-muted); transition: all 0.2s; }
+.icon-btn svg { width: 15px; height: 15px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.icon-btn:hover { border-color: var(--accent); color: var(--accent); }
+.clock-pill { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; padding: 0.3rem 0.65rem; border-radius: 6px; background: var(--surface); border: 1px solid var(--border); color: var(--text-muted); }
+.avail-live { display: inline-flex; align-items: center; gap: 0.4rem; font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--text-muted); }
+.avail-live::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 8px var(--green); }
+
+/* FLOATING ICON DOCK (MATCHING SCREENSHOT) */
+.dock {
+  position: fixed;
+  bottom: 1.15rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 90;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.55rem;
+  background: var(--dock-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.42);
+}
+.dock-icon {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  transition: all 0.18s ease;
+}
+.dock-icon svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.dock-icon:hover { background: var(--surface-hover); color: var(--text); }
+.dock-icon.active { background: var(--text); color: var(--bg); }
+.dock-icon::after {
+  content: attr(data-tip);
+  position: absolute;
+  bottom: 44px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.2rem 0.5rem;
+  border-radius: 5px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.62rem;
+  color: var(--text);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s;
+}
+.dock-icon:hover::after { opacity: 1; }
+.dock-sep { width: 1px; height: 18px; background: var(--border); margin: 0 0.2rem; }
+.cmd-btn { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.42rem 0.78rem; border-radius: 999px; font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--text-muted); transition: all 0.18s; }
+.cmd-btn svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2; }
+.cmd-btn:hover { background: var(--surface-hover); color: var(--text); }
+
+/* CMD+K MODAL */
+.cmd-backdrop { position: fixed; inset: 0; z-index: 150; background: rgba(0, 0, 0, 0.65); backdrop-filter: blur(4px); display: none; align-items: flex-start; justify-content: center; padding-top: 14vh; }
+.cmd-backdrop.open { display: flex; }
+.cmd-modal { width: min(92vw, 480px); background: var(--surface); border: 1px solid var(--border-strong); border-radius: 14px; overflow: hidden; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); }
+.cmd-input-wrap { display: flex; align-items: center; gap: 0.6rem; padding: 0.85rem 1rem; border-bottom: 1px solid var(--border); }
+.cmd-input { width: 100%; background: none; border: none; color: var(--text); font-size: 0.9rem; outline: none; }
+.cmd-results { max-height: 290px; overflow-y: auto; padding: 0.45rem; }
+.cmd-item { display: flex; align-items: center; justify-content: space-between; padding: 0.65rem 0.75rem; border-radius: 8px; font-size: 0.82rem; color: var(--text); transition: background 0.15s; }
+.cmd-item:hover { background: var(--surface-hover); color: var(--accent); }
+.cmd-item span { font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; color: var(--text-faint); }
+
+/* LIVING BACKGROUND */
+.ambient { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.blob { position: absolute; border-radius: 50%; filter: blur(90px); opacity: var(--blob-op); will-change: transform; }
+.b1 { width: 460px; height: 460px; background: #d83a7e; top: -120px; left: -140px; animation: drift1 24s ease-in-out infinite alternate; }
+.b2 { width: 520px; height: 520px; background: #7c3aed; top: 35%; right: -200px; animation: drift2 30s ease-in-out infinite alternate; }
+.b3 { width: 420px; height: 420px; background: #f472b6; bottom: -160px; left: 20%; animation: drift3 27s ease-in-out infinite alternate; }
+@keyframes drift1 { to { transform: translate3d(180px, 220px, 0) scale(1.15); } }
+@keyframes drift2 { to { transform: translate3d(-220px, -160px, 0) scale(0.9); } }
+@keyframes drift3 { to { transform: translate3d(240px, -140px, 0) scale(1.2); } }
+.progress { position: fixed; top: 0; left: 0; width: 100%; height: 3px; background: var(--accent); transform: scaleX(0); transform-origin: 0 50%; z-index: 200; pointer-events: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .mode-pill.nudge, .mode-pill.nudge::before, .mode-dot::after, .avatar-wrap::before, .avatar-ring, .blob, .hero > * { animation: none; }
+  .mode-pill.nudge::before { opacity: 0.6; }
+  .hl { animation: none; background-size: 100% 100%; }
+  .exp-body, .exp-body > .exp-grid { transition: none; }
+  .deck-card { transition: none; }
+  .deck-card.fly-out { transform: none !important; opacity: 0 !important; }
+}
+@media (max-width: 680px) {
+  .work-grid, .decks-grid, .schema-grid, .clock-grid { grid-template-columns: 1fr; }
+  .cycle-strip { grid-template-columns: 1fr 1fr; }
+  .b3 { display: none; }
+  .blob { filter: blur(60px); }
+  .exp-grid { grid-template-columns: 1fr; }
+  .showcase-card { grid-template-columns: 1fr; }
+  .showcase-media { border-right: none; border-bottom: 1px solid var(--border); min-height: 190px; }
+  .footer-right { align-items: flex-start; }
+}
+
+/* CREDENTIALS: REAL CERTIFICATES */
+.cert-label { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-faint); margin-bottom: 0.65rem; }
+.cert-label span { color: var(--accent); margin-right: 0.35rem; }
+.cert-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.85rem; }
+.cert-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.2s ease, border-color 0.2s ease; }
+.cert-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.cert-thumb { position: relative; display: block; width: 100%; aspect-ratio: 1.45; overflow: hidden; background: var(--bg); border-bottom: 1px solid var(--border); cursor: zoom-in; }
+.cert-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1); }
+.cert-card:hover .cert-thumb img { transform: scale(1.04); }
+.cert-view { position: absolute; right: 0.55rem; bottom: 0.55rem; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 600; padding: 0.22rem 0.55rem; border-radius: 999px; background: var(--dock-bg); border: 1px solid var(--border-strong); color: var(--text); opacity: 0; transform: translateY(4px); transition: all 0.2s ease; }
+.cert-card:hover .cert-view, .cert-thumb:focus-visible .cert-view { opacity: 1; transform: none; }
+.cert-body { padding: 0.8rem 0.9rem 0.85rem; display: flex; flex-direction: column; flex: 1; }
+.cert-issuer { font-family: 'JetBrains Mono', monospace; font-size: 0.58rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+.cert-title { font-size: 0.84rem; font-weight: 600; color: var(--text); line-height: 1.35; margin-top: 0.3rem; }
+.cert-detail { font-size: 0.72rem; color: var(--text-muted); margin-top: 0.25rem; line-height: 1.4; }
+.cert-foot { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-top: auto; padding-top: 0.65rem; border-top: 1px dashed var(--border); margin-top: 0.7rem; }
+.cert-date { font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; color: var(--text-faint); }
+.cert-link { font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; font-weight: 600; color: var(--accent); }
+.cert-link:hover { text-decoration: underline; }
+.cert-label-2 { margin-top: 1.5rem; }
+.cert-note { font-size: 0.7rem; color: var(--text-faint); margin-top: 0.9rem; }
+
+.lb { position: fixed; inset: 0; z-index: 160; background: rgba(0, 0, 0, 0.82); backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; flex-direction: column; gap: 0.8rem; padding: 1.25rem; }
+.lb.open { display: flex; }
+.lb img { max-width: min(94vw, 980px); max-height: 78vh; border-radius: 8px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55); background: #fff; }
+.lb-cap { display: flex; align-items: center; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1rem; font-size: 0.8rem; color: #e8e8ee; text-align: center; }
+.lb-cap b { font-weight: 600; }
+.lb-cap a { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--accent); }
+.lb-close { position: absolute; top: 1rem; right: 1rem; width: 38px; height: 38px; border-radius: 50%; background: var(--surface); border: 1px solid var(--border-strong); color: var(--text); font-size: 1.1rem; line-height: 1; }
+@media (max-width: 680px) { .cert-grid { grid-template-columns: 1fr; } }
+
+/* CERTIFICATE DECKS */
+.deck-stage { height: 276px; }
+.deck-card { gap: 0.5rem; }
+.card-thumb { display: block; position: relative; width: 100%; height: 82px; flex-shrink: 0; padding: 0; border-radius: 6px; overflow: hidden; border: 1px solid var(--border-strong); background: var(--surface); cursor: zoom-in; }
+.card-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1); }
+.deck-card:hover .card-thumb img { transform: scale(1.05); }
+.card-title { margin-top: 0.15rem; }
+.card-actions { display: flex; align-items: center; gap: 0.9rem; padding-top: 0.45rem; border-top: 1px dashed var(--border); }
+.card-actions .card-verify { border-top: none; padding-top: 0; background: none; border: none; cursor: pointer; }
+.card-actions .card-verify:hover { color: var(--accent); }
+.card-detail { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.cert-note { font-size: 0.7rem; color: var(--text-faint); margin-top: 0.9rem; }
 </style>
+
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
 
-<nav id="nav" aria-label="Main">
-  <a href="#hero" class="logo">Ruth<span>.</span></a>
-  <div class="nav-links">
-    <a href="#about">About</a>
-    <a href="#projects">Work</a>
-    <a href="#tools">Tools</a>
-    <a href="#skills">Skills</a>
-    <a href="#process">Process</a>
-    <a href="#contact" class="nav-cta">Let's talk</a>
-  </div>
-  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+<div class="ambient" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<div class="container">
+  <header class="topbar" id="top">
+    <nav class="mode-switch" aria-label="Portfolio mode">
+      <button type="button" class="mode-pill active" aria-current="page">Learning</button>
+      <a href="https://chisom-07.github.io" target="_blank" rel="noopener" class="mode-pill external nudge" id="devPill">
+        Developer <span aria-hidden="true">↗</span>
+        <span class="mode-dot" id="devDot" aria-hidden="true"></span>
+      </a>
+    </nav>
+    <button type="button" class="theme-btn" id="themeToggle" aria-label="Switch light or dark theme" title="Toggle theme">
+      <span id="themeIcon">☀</span>
+    </button>
+  </header>
+
+  <section class="hero" aria-label="Introduction">
+    <div class="avatar-wrap">
+      <div class="avatar-ring"><div class="avatar-initials">RA</div></div>
+      <span class="status-dot" title="Available for remote roles"></span>
+    </div>
+    <h1 class="hero-script">Ruth</h1>
+    <div class="hero-kicker">Learning Specialist <span>•</span> eLearning <span>•</span> EdTech</div>
+    <p class="hero-tagline">Learning doesn’t have to be hard—you just have to <mark class="hl">explore</mark>.</p>
+
+    <div class="contact-pills">
+      <a href="https://linkedin.com/in/ruth-ayogu" target="_blank" rel="noopener" class="pill-link">
+        <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn <span class="arrow">↗</span>
+      </a>
+      <a href="mailto:chisomruth07@gmail.com?subject=Hello%20Ruth" class="pill-link">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Email <span class="arrow">↗</span>
+      </a>
+      <a href="https://github.com/Chisom-07" target="_blank" rel="noopener" class="pill-link">
+        <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        GitHub <span class="arrow">↗</span>
+      </a>
+      <a href="ruth-ayogu-learning-specialist-cv.pdf" class="pill-link" download>
+        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg>
+        Resume <span class="arrow">↓</span>
+      </a>
+    </div>
+
+    <div class="metrics-row">
+      <div><div class="metric-val">4+</div><div class="metric-lbl">Years in Education</div></div>
+      <div><div class="metric-val">350+</div><div class="metric-lbl">Learners Reached</div></div>
+      <div><div class="metric-val">1,150</div><div class="metric-lbl">Assessment Records</div></div>
+    </div>
+  </section>
+
+  <section class="sec" id="experience">
+    <div class="sec-head">
+      <h2 class="sec-title">A short record.</h2>
+      <p class="sec-sub">Diagnostic interventions, educator mobilization, and digital learning systems built from real classrooms.</p>
+    </div>
+
+    <div class="exp-list">
+      <article class="exp-item open">
+        <button type="button" class="exp-trigger" aria-expanded="true">
+          <div class="exp-left">
+            <span class="exp-num">01</span>
+            <div>
+              <div class="exp-role">Founder &amp; Learning Specialist <span class="now-badge">NOW</span></div>
+              <div class="exp-org">Odiuko Educational Services · DEC 2025 — PRESENT</div>
+            </div>
+          </div>
+          <span class="exp-toggle-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="exp-body">
+          <div class="exp-grid">
+            <ul class="exp-bullets">
+              <li>Design individualized diagnostic and remediation pathways for K–12 learners in mathematics, literacy, and sciences.</li>
+              <li>Build interactive eLearning modules and custom EdTech platforms (LearnQuest &amp; LearnAid) to close recurring skill gaps.</li>
+              <li>Deliver cohort-based virtual workshops and tutor coaching for 50+ educators and learners.</li>
+            </ul>
+            <div class="exp-stack-col">
+              <div class="stack-lbl">Stack</div>
+              <div class="stack-pills">
+                <span class="stack-pill">Genially</span>
+                <span class="stack-pill">Excel</span>
+                <span class="stack-pill">Supabase</span>
+                <span class="stack-pill">MTSS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-item">
+        <button type="button" class="exp-trigger" aria-expanded="false">
+          <div class="exp-left">
+            <span class="exp-num">02</span>
+            <div>
+              <div class="exp-role">Mobilization &amp; Educator Empowerment Volunteer</div>
+              <div class="exp-org">1 Million Teachers (1MT) SEPT 2025</div>
+            </div>
+          </div>
+          <span class="exp-toggle-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="exp-body">
+          <div class="exp-grid">
+            <ul class="exp-bullets">
+              <li>Collaborate with the mobilization team to facilitate partnerships with state and government education stakeholders.</li>
+              <li>Supported the coordination of large-scale programs aimed at empowering educators.</li>
+              <li>Maintained communication channels between the organization and public sector partners to ensure program success.</li>
+            </ul>
+            <div class="exp-stack-col">
+              <div class="stack-lbl">Stack</div>
+              <div class="stack-pills">
+                <span class="stack-pill">Zoom</span>
+                <span class="stack-pill">Analytics</span>
+                <span class="stack-pill">Facilitation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-item">
+        <button type="button" class="exp-trigger" aria-expanded="false">
+          <div class="exp-left">
+            <span class="exp-num">03</span>
+            <div>
+              <div class="exp-role">Classroom Educator &amp; Administrator</div>
+              <div class="exp-org">Alsta School · Assistant Teacher → Class Teacher → Administrator · 4 YEARS</div>
+            </div>
+          </div>
+          <span class="exp-toggle-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="exp-body">
+          <div class="exp-grid">
+            <div class="exp-roles">
+              <div class="role-step">
+                <div class="role-title">Administrator <span>20XX – 20XX</span></div>
+                <ul class="exp-bullets">
+                  <li>Delivered teacher training sessions for school staff.</li>
+                  <li>Led digital tool adoption across teaching teams.</li>
+                </ul>
+              </div>
+              <div class="role-step">
+                <div class="role-title">Class Teacher <span>20XX – 20XX</span></div>
+                <ul class="exp-bullets">
+                  <li>Conducted multi-term cohort analysis across 46 learners and 17 subjects (1,150 score records) to build a 4-tier intervention dashboard.</li>
+                  <li>Led classroom instruction and differentiated curriculum planning.</li>
+                </ul>
+              </div>
+              <div class="role-step">
+                <div class="role-title">Assistant Teacher <span>20XX – 20XX</span></div>
+                <ul class="exp-bullets">
+                  <li>[Add one outcome from your assistant teacher role]</li>
+                </ul>
+              </div>
+            </div>
+            <div class="exp-stack-col">
+              <div class="stack-lbl">Stack</div>
+              <div class="stack-pills">
+                <span class="stack-pill">Excel</span>
+                <span class="stack-pill">Classroom</span>
+                <span class="stack-pill">Canva</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="work">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">Selected Work</h2>
+        <p class="sec-sub">A curated collection of learning analytics, eLearning, and tools.</p>
+      </div>
+    </div>
+
+    <div class="work-grid">
+      <article class="work-card">
+        <a href="case-study.html" class="work-thumb">
+          <img src="learner-performance-image.png" alt="Learner Performance Analysis & Intervention Dashboard" loading="lazy" onerror="this.style.display='none'" />
+        </a>
+        <div class="work-meta">
+          <div class="work-top">
+            <div>
+              <h3 class="work-name"><a href="case-study.html">Learner Performance Dashboard</a></h3>
+              <p class="work-hook">1,150 records across 46 learners turned into a 4-tier intervention plan.</p>
+            </div>
+            <a href="case-study.html" class="work-arrow" aria-label="Read Learner Performance Dashboard case study">↗</a>
+          </div>
+          <div class="work-bottom">
+            <div class="work-tags"><span class="work-tag">Excel</span><span class="work-tag">· Analytics</span><span class="work-tag">· MTSS</span></div>
+            <a href="learner-performance-analysis-and-intervention-dashboard.xlsx" class="work-extra-link" download>download ↓</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card">
+        <a href="https://view.genially.com/6aa2ad438f9ca5588d12010a" target="_blank" rel="noopener" class="work-thumb">
+          <img src="genially.jpeg" alt="Plant Power: The Photosynthesis Mystery" loading="lazy" onerror="this.style.display='none'" />
+        </a>
+        <div class="work-meta">
+          <div class="work-top">
+            <div>
+              <h3 class="work-name"><a href="https://view.genially.com/6aa2ad438f9ca5588d12010a" target="_blank" rel="noopener">Plant Power Mystery</a></h3>
+              <p class="work-hook">Self-paced Genially narrative lesson on photosynthesis for ages 8–9.</p>
+            </div>
+            <a href="https://view.genially.com/6aa2ad438f9ca5588d12010a" target="_blank" rel="noopener" class="work-arrow" aria-label="Play Plant Power Genially lesson">↗</a>
+          </div>
+          <div class="work-bottom">
+            <div class="work-tags"><span class="work-tag">Genially</span><span class="work-tag">· eLearning</span><span class="work-tag">· K–12</span></div>
+            <a href="https://view.genially.com/6aa2ad438f9ca5588d12010a" target="_blank" rel="noopener" class="work-extra-link">play ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card">
+        <a href="https://learnaid.lovable.app" target="_blank" rel="noopener" class="work-thumb">
+          <div class="thumb-art">
+            <span class="thumb-badge">EDTECH TOOL</span>
+            <div class="thumb-title">LearnAid — AI Course Generator</div>
+          </div>
+        </a>
+        <div class="work-meta">
+          <div class="work-top">
+            <div>
+              <h3 class="work-name"><a href="https://learnaid.lovable.app" target="_blank" rel="noopener">LearnAid</a></h3>
+              <p class="work-hook">Cuts the time between a teacher’s idea and a structured learner course.</p>
+            </div>
+            <a href="https://learnaid.lovable.app" target="_blank" rel="noopener" class="work-arrow" aria-label="Try LearnAid">↗</a>
+          </div>
+          <div class="work-bottom">
+            <div class="work-tags"><span class="work-tag">AI Design</span><span class="work-tag">· Web App</span></div>
+            <a href="https://learnaid.lovable.app" target="_blank" rel="noopener" class="work-extra-link">open ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card">
+        <a href="https://learnquest.odiuko.ng" target="_blank" rel="noopener" class="work-thumb">
+          <div class="thumb-art">
+            <span class="thumb-badge">LMS PLATFORM</span>
+            <div class="thumb-title">LearnQuest — Course &amp; Progress LMS</div>
+          </div>
+        </a>
+        <div class="work-meta">
+          <div class="work-top">
+            <div>
+              <h3 class="work-name"><a href="https://learnquest.odiuko.ng" target="_blank" rel="noopener">LearnQuest</a></h3>
+              <p class="work-hook">Database-backed LMS for course delivery and learner progress tracking.</p>
+            </div>
+            <a href="https://learnquest.odiuko.ng" target="_blank" rel="noopener" class="work-arrow" aria-label="Open LearnQuest">↗</a>
+          </div>
+          <div class="work-bottom">
+            <div class="work-tags"><span class="work-tag">LMS</span><span class="work-tag">· Supabase</span><span class="work-tag">· Web App</span></div>
+            <a href="https://learnquest.odiuko.ng" target="_blank" rel="noopener" class="work-extra-link">open ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="credentials">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">Credentials &amp; Toolkit</h2>
+        <p class="sec-sub">Tap or swipe the top card to cycle the deck. View opens the certificate full size.</p>
+      </div>
+    </div>
+
+    <div class="decks-grid">
+      <div class="deck-group" data-deck="design">
+        <div class="deck-header">
+          <h3 class="deck-heading">Learning Design</h3>
+          <span class="deck-counter" aria-live="polite">1 / 3</span>
+        </div>
+        <div class="deck-stage" role="region" aria-label="Learning Design certificates deck">
+          <div class="deck-card" data-pos="0">
+            <button type="button" class="cert-open card-thumb" data-full="certificates/cert-multimedia-elearning.jpg" data-title="Multimedia for e-Learning" data-meta="Learning Sciences for Innovators · Mar 5, 2026" data-verify="https://cmulearn.org/verify-certificate/ZjJhLyPiedzT4uv/?certificate_id=ZjJhLyPiedzT4uv" aria-label="View certificate: Multimedia for e-Learning">
+              <img src="certificates/cert-multimedia-elearning.jpg" alt="" loading="lazy" />
+            </button>
+            <div>
+              <div class="card-issuer">Learning Sciences for Innovators</div>
+              <div class="card-title">Multimedia for e-Learning</div>
+              <div class="card-detail">Mar 5, 2026 · In collaboration with Carnegie Mellon University</div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="card-verify cert-open" data-full="certificates/cert-multimedia-elearning.jpg" data-title="Multimedia for e-Learning" data-meta="Learning Sciences for Innovators · Mar 5, 2026" data-verify="https://cmulearn.org/verify-certificate/ZjJhLyPiedzT4uv/?certificate_id=ZjJhLyPiedzT4uv">View ⤢</button>
+              <a href="https://cmulearn.org/verify-certificate/ZjJhLyPiedzT4uv/?certificate_id=ZjJhLyPiedzT4uv" target="_blank" rel="noopener" class="card-verify">Verify ↗</a>
+            </div>
+          </div>
+          <div class="deck-card" data-pos="1">
+            <button type="button" class="cert-open card-thumb" data-full="certificates/cert-educational-game-design.jpg" data-title="Educational Game Design" data-meta="Learning Sciences for Innovators · Apr 17, 2026" data-verify="https://cmulearn.org/verify-certificate/yhvjFfcNuoqOVzD/?certificate_id=yhvjFfcNuoqOVzD" aria-label="View certificate: Educational Game Design">
+              <img src="certificates/cert-educational-game-design.jpg" alt="" loading="lazy" />
+            </button>
+            <div>
+              <div class="card-issuer">Learning Sciences for Innovators</div>
+              <div class="card-title">Educational Game Design</div>
+              <div class="card-detail">Apr 17, 2026 · In collaboration with Carnegie Mellon University</div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="card-verify cert-open" data-full="certificates/cert-educational-game-design.jpg" data-title="Educational Game Design" data-meta="Learning Sciences for Innovators · Apr 17, 2026" data-verify="https://cmulearn.org/verify-certificate/yhvjFfcNuoqOVzD/?certificate_id=yhvjFfcNuoqOVzD">View ⤢</button>
+              <a href="https://cmulearn.org/verify-certificate/yhvjFfcNuoqOVzD/?certificate_id=yhvjFfcNuoqOVzD" target="_blank" rel="noopener" class="card-verify">Verify ↗</a>
+            </div>
+          </div>
+          <div class="deck-card" data-pos="2">
+            <button type="button" class="cert-open card-thumb" data-full="certificates/cert-lms-foundations.jpg" data-title="Foundations of Learning Management Systems (LMS)" data-meta="LinkedIn Learning · Mar 7, 2026" aria-label="View certificate: Foundations of Learning Management Systems (LMS)">
+              <img src="certificates/cert-lms-foundations.jpg" alt="" loading="lazy" />
+            </button>
+            <div>
+              <div class="card-issuer">LinkedIn Learning</div>
+              <div class="card-title">Foundations of Learning Management Systems (LMS)</div>
+              <div class="card-detail">Mar 7, 2026 · Course completion certificate</div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="card-verify cert-open" data-full="certificates/cert-lms-foundations.jpg" data-title="Foundations of Learning Management Systems (LMS)" data-meta="LinkedIn Learning · Mar 7, 2026">View ⤢</button>
+              <button type="button" class="card-verify" data-copy="8a8dae5579ff7d2f84afad6eea846c7b8b273b6d7027b1c9e53eaea41690b62a">Copy ID</button>
+            </div>
+          </div>
+        </div>
+        <div class="deck-controls">
+          <span class="deck-hint">Tap card or swipe</span>
+          <button type="button" class="deck-next">Next →</button>
+        </div>
+      </div>
+      <div class="deck-group" data-deck="delivery">
+        <div class="deck-header">
+          <h3 class="deck-heading">Delivery &amp; Tools</h3>
+          <span class="deck-counter" aria-live="polite">1 / 1</span>
+        </div>
+        <div class="deck-stage" role="region" aria-label="Delivery &amp; Tools certificates deck">
+          <div class="deck-card" data-pos="0">
+            <button type="button" class="cert-open card-thumb" data-full="certificates/cert-project-management-kaya.jpg" data-title="Project Management Leadership" data-meta="Kaya · Jan 13, 2026" aria-label="View certificate: Project Management Leadership">
+              <img src="certificates/cert-project-management-kaya.jpg" alt="" loading="lazy" />
+            </button>
+            <div>
+              <div class="card-issuer">Kaya · Humanitarian Leadership Academy</div>
+              <div class="card-title">Project Management Leadership</div>
+              <div class="card-detail">Jan 13, 2026 · Course provided by Learning Pool</div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="card-verify cert-open" data-full="certificates/cert-project-management-kaya.jpg" data-title="Project Management Leadership" data-meta="Kaya · Jan 13, 2026">View ⤢</button>
+              <button type="button" class="card-verify" data-copy="0637506812RA">Copy ID</button>
+            </div>
+          </div>
+        </div>
+        <div class="deck-controls">
+          <span class="deck-hint">Tap card or swipe</span>
+          <button type="button" class="deck-next">Next →</button>
+        </div>
+      </div>
+      <div class="deck-group" data-deck="teaching">
+        <div class="deck-header">
+          <h3 class="deck-heading">Teaching</h3>
+          <span class="deck-counter" aria-live="polite">1 / 1</span>
+        </div>
+        <div class="deck-stage" role="region" aria-label="Teaching certificates deck">
+          <div class="deck-card" data-pos="0">
+            <button type="button" class="cert-open card-thumb" data-full="certificates/cert-digital-teacher-unesco.jpg" data-title="The Digital Teacher (English)" data-meta="UNESCO MGIEP · Jan 2026" data-verify="https://www.framerspace.com/verifyCertificate" data-code="2b01dea1-effc-4e70-9a90-0eb0342c70b9" aria-label="View certificate: The Digital Teacher (English)">
+              <img src="certificates/cert-digital-teacher-unesco.jpg" alt="" loading="lazy" />
+            </button>
+            <div>
+              <div class="card-issuer">UNESCO MGIEP</div>
+              <div class="card-title">The Digital Teacher (English)</div>
+              <div class="card-detail">Jan 2026 · Mahatma Gandhi Institute of Education for Peace and Sustainable Development</div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="card-verify cert-open" data-full="certificates/cert-digital-teacher-unesco.jpg" data-title="The Digital Teacher (English)" data-meta="UNESCO MGIEP · Jan 2026" data-verify="https://www.framerspace.com/verifyCertificate" data-code="2b01dea1-effc-4e70-9a90-0eb0342c70b9">View ⤢</button>
+              <a href="https://www.framerspace.com/verifyCertificate" target="_blank" rel="noopener" class="card-verify">Verify ↗</a>
+            </div>
+          </div>
+        </div>
+        <div class="deck-controls">
+          <span class="deck-hint">Tap card or swipe</span>
+          <button type="button" class="deck-next">Next →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="process">
+    <div class="sec-head">
+      <h2 class="sec-title">Diagnostic-Remedial Cycle</h2>
+      <p class="sec-sub">Evidence-based sequence used across every learner intervention.</p>
+    </div>
+    <div class="cycle-strip">
+      <div class="cycle-step"><div class="cycle-num">01</div><div class="cycle-name">Intake</div><div class="cycle-desc">Audit past scores to isolate root skill gaps.</div></div>
+      <div class="cycle-step"><div class="cycle-num">02</div><div class="cycle-name">Tiers</div><div class="cycle-desc">Match support intensity to learner need.</div></div>
+      <div class="cycle-step"><div class="cycle-num">03</div><div class="cycle-name">Scaffold</div><div class="cycle-desc">1:1 or small-group targeted drills.</div></div>
+      <div class="cycle-step"><div class="cycle-num">04</div><div class="cycle-name">Build</div><div class="cycle-desc">Interactive visual or digital media.</div></div>
+      <div class="cycle-step"><div class="cycle-num">05</div><div class="cycle-name">Monitor</div><div class="cycle-desc">Weekly dashboard check &amp; 48h pivot.</div></div>
+    </div>
+  </section>
+
+
+<nav class="dock" aria-label="Primary navigation dock">
+  <a href="index.html" class="dock-icon active" data-tip="Home" aria-label="Home">
+    <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+  </a>
+  <a href="projects.html" class="dock-icon" data-tip="Projects & Case Studies" aria-label="Projects and Case Studies">
+    <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+  </a>
+  <a href="about.html" class="dock-icon" data-tip="About Me" aria-label="About Me">
+    <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+  </a>
+  <a href="mailto:chisomruth07@gmail.com?subject=Hello%20Ruth" class="dock-icon" data-tip="Send a Note" aria-label="Send a Note">
+    <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+  </a>
+  <span class="dock-sep"></span>
+  <button type="button" class="cmd-btn" id="openCmd" aria-label="Search portfolio">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    <span>Ctrl K</span>
+  </button>
 </nav>
-<div class="mnav" id="mnav">
-  <a href="#about">About</a><a href="#projects">Work</a><a href="#tools">Tools</a><a href="#skills">Skills</a><a href="#process">Process</a><a href="#contact">Contact</a>
-</div>
 
-<main id="main">
-<section id="hero" class="hero">
-  <div class="hero-grid">
-    <div>
-      <div class="avail"><span class="pulse"></span>Open to remote roles</div>
-      <h1 class="hero-headline">Closing learning gaps with <em>data and pedagogy</em>, not guesswork.</h1>
-      <p class="hero-sub">I find the root cause behind a learner's struggle, read the assessment data to confirm it, and build the intervention plans, lessons and tools that move that learner forward.</p>
-      <div class="hero-btns">
-        <a href="#projects" class="btn btn-primary">View my work</a>
-        <a href="ruth-ayogu-learning-specialist-cv.pdf" class="btn btn-outline">Download CV</a>
-      </div>
-      <div class="stats">
-        <div><div class="stat-num">4+</div><div class="stat-label">Years in education</div></div>
-        <div><div class="stat-num">10+</div><div class="stat-label">Courses designed</div></div>
-        <div><div class="stat-num">350+</div><div class="stat-label">Learners reached</div></div>
-      </div>
-    </div>
-    <div>
-      <div class="hero-card">
-        <div class="hero-card-img"><div class="avatar" aria-hidden="true">RA</div></div>
-        <div class="hero-card-info">
-          <div>
-            <div class="hero-card-name">Ruth Ayogu</div>
-            <div class="hero-card-role">Learning Specialist · Lagos, Nigeria</div>
-          </div>
-          <div class="chips"><span class="chip">Learning analytics</span><span class="chip">eLearning</span><span class="chip">K–12 support</span><span class="chip">EdTech</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="about">
-  <div class="inner about-grid">
-    <div class="reveal">
-      <div class="label">About</div><div class="gold-line"></div>
-      <h2>Educator, interventionist, <em>builder.</em></h2>
-    </div>
-    <div class="about-main reveal">
-      <p>I'm a <strong>learning specialist</strong> who believes most academic struggles aren't about ability. They come from specific gaps that a busy classroom rarely catches in time. I've spent four years teaching, leading in a primary school and managing its digital tools, learning how to find those gaps early and close them.</p>
-      <p>My work sits where <strong>learner data, diagnostic assessment, learning design and practical technology</strong> meet. I also build the learning tools I wish I'd had in the classroom, which is why two of them appear on this page.</p>
-      <p>I'm looking for roles in <strong>learning support, learning analytics, eLearning development and EdTech</strong>, with schools and learning teams that want rigour and creativity in the same person.</p>
-      <div class="strengths">
-        <div class="strength"><h3>Diagnostic gap analysis</h3><p>Finding root-cause hurdles through formative assessment and learner data.</p></div>
-        <div class="strength"><h3>Tiered intervention design</h3><p>Support pathways that help struggling learners and stretch strong ones.</p></div>
-        <div class="strength"><h3>Learning analytics</h3><p>Turning multi-term assessment records into dashboards a teacher can act on.</p></div>
-        <div class="strength"><h3>Digital tool fluency</h3><p>LMS platforms, interactive media and remote workflows, used and built.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="projects">
-  <div class="inner">
-    <div class="head reveal">
-      <div><div class="label">Selected work</div><div class="gold-line"></div><h2>Projects that solved <em>real problems</em></h2></div>
-      <p>Each one starts with a learning problem, shows how I approached it and what changed.</p>
-    </div>
-    <div class="projects">
-
-      <article class="card reveal">
-        <div class="visual"><img src="learner-performance-image.png" alt="Excel dashboard showing learner performance by subject against a 70% threshold" loading="lazy" /></div>
-        <div class="content">
-          <div>
-            <div class="kicker">Project 01 · Data analysis</div>
-            <h3 class="title">Learner Performance Analysis &amp; Intervention Dashboard</h3>
-            <div class="case">
-              <div><h4>Problem</h4><p>Assessment scores sat in three separate term sheets, so recurring gaps, cohort trends and learners needing support were invisible.</p></div>
-              <div><h4>What I built</h4><p>A multi-term Excel dashboard that turns 1,150 subject-score records across 46 learners and 17 subjects into performance insights, support tiers and intervention recommendations.</p></div>
-              <div><h4>Result</h4><p class="win">Cohort average of 87.3%. Nine priority learner-terms flagged. IGBO identified as a recurring class-wide gap. A four-tier intervention plan produced.</p></div>
-            </div>
-            <div class="tags"><span class="tag">Microsoft Excel</span><span class="tag">Data cleaning</span><span class="tag">Data visualisation</span><span class="tag">Learning analytics</span><span class="tag">4-tier support model</span></div>
-          </div>
-          <div class="actions">
-            <a href="case-study.html" class="btn btn-primary btn-sm">Read the case study</a>
-            <a href="case-study.html#dashboard" class="btn btn-outline btn-sm">Preview dashboard</a>
-            <a href="learner-performance-analysis-and-intervention-dashboard.xlsx" class="btn btn-outline btn-sm" download>Download .xlsx</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card reveal">
-        <div class="visual"><img src="genially.jpeg" alt="Plant Power, an interactive Genially lesson on photosynthesis for ages 8 to 9" loading="lazy" /></div>
-        <div class="content">
-          <div>
-            <div class="kicker">Project 02 · eLearning development · Ages 8–9</div>
-            <h3 class="title">Plant Power: The Photosynthesis Mystery</h3>
-            <div class="case">
-              <div><h4>Problem</h4><p>Photosynthesis is invisible and abstract. Static diagrams and textbook explanations rarely create the discovery moment that makes it stick for 8 to 9 year olds.</p></div>
-              <div><h4>What I built</h4><p>A mystery-narrative lesson in Genially where learners work out, step by step, how plants make food. Animation, clickable interactions and embedded questions keep them doing, not just reading.</p></div>
-              <div><h4>Result</h4><p class="win">A fully self-paced lesson that works in class or at home, designed for 8 to 9 year olds to navigate on their own.</p></div>
-            </div>
-            <div class="tags"><span class="tag">Genially</span><span class="tag">Instructional design</span><span class="tag">eLearning development</span><span class="tag">Visual storytelling</span><span class="tag">Primary education</span></div>
-          </div>
-          <div class="actions"><a href="https://view.genially.com/6aa2ad438f9ca5588d12010a" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Play the lesson</a></div>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<section id="tools" style="background:var(--black)">
-  <div class="inner">
-    <div class="head reveal">
-      <div><div class="label">Tools I've built</div><div class="gold-line"></div><h2>Learning tools, <em>built by a teacher</em></h2></div>
-      <p>Two working products that come from problems I met in the classroom.</p>
-    </div>
-    <div class="tools">
-      <article class="tool reveal">
-        <h3>LearnAid</h3>
-        <p>An AI-powered course generator built to cut the time between a teacher's idea and a structured course that learners can follow.</p>
-        <div class="tags"><span class="tag">AI-assisted course design</span><span class="tag">Web app</span></div>
-        <div class="actions"><a href="https://learnaid.lovable.app" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Try LearnAid</a></div>
-      </article>
-      <article class="tool reveal">
-        <h3>LearnQuest</h3>
-        <p>A learning management system for delivering courses and tracking learner progress, with a database-backed login and course structure.</p>
-        <div class="tags"><span class="tag">LMS</span><span class="tag">Web app</span><span class="tag">Supabase</span></div>
-        <div class="actions"><a href="https://learnquest.odiuko.ng" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open LearnQuest</a></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="skills">
-  <div class="inner">
-    <div class="head reveal"><div><div class="label">Capabilities</div><div class="gold-line"></div><h2>What I bring <em>to the team</em></h2></div></div>
-    <div class="skills">
-      <div class="group reveal"><h3>Diagnosis and intervention</h3><div class="tags">
-        <span class="skill hl">Academic intervention</span><span class="skill hl">Diagnostic assessment</span><span class="skill hl">Multi-tiered support (MTSS/RTI)</span><span class="skill">Foundational literacy &amp; numeracy</span><span class="skill">Curriculum differentiation</span><span class="skill">Individualised learning plans</span><span class="skill">Mastery-based learning</span></div></div>
-      <div class="group reveal"><h3>Analytics and tools</h3><div class="tags">
-        <span class="skill hl">Advanced Excel trackers</span><span class="skill hl">Learning analytics dashboards</span><span class="skill">Google Sheets &amp; data validation</span><span class="skill">Cohort trend analysis</span><span class="skill">Genially &amp; interactive media</span><span class="skill">Google Classroom</span><span class="skill">LMS platforms</span></div></div>
-      <div class="group reveal"><h3>Working with people</h3><div class="tags">
-        <span class="skill hl">Teacher training</span><span class="skill hl">Facilitation</span><span class="skill">Project coordination</span><span class="skill">Stakeholder communication</span><span class="skill">Written communication</span><span class="skill">Research &amp; synthesis</span><span class="skill">Remote collaboration</span></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="process">
-  <div class="inner">
-    <div class="process-head reveal">
-      <div class="label">How I work</div><div class="gold-line"></div>
-      <h2>The diagnostic-remedial <em>cycle</em></h2>
-      <p>Every intervention follows the same evidence-based sequence, so progress can be seen and checked.</p>
-    </div>
-    <ol class="steps">
-      <li class="step reveal"><div class="circle">01</div><div><h3>Diagnostic intake</h3><p>Review past test data and continuous assessment to find the root-cause skill gaps.</p></div></li>
-      <li class="step reveal"><div class="circle">02</div><div><h3>Tier allocation</h3><p>Place learners in support tiers so the intensity of help matches the need.</p></div></li>
-      <li class="step reveal"><div class="circle">03</div><div><h3>Scaffolded delivery</h3><p>Teach one-to-one or in small groups with targeted drills and scaffolds.</p></div></li>
-      <li class="step reveal"><div class="circle">04</div><div><h3>Content development</h3><p>Write and build materials in the right format: text, visual, audio or interactive.</p></div></li>
-      <li class="step reveal"><div class="circle">05</div><div><h3>Progress monitoring</h3><p>Check weekly, update the dashboard and adjust instruction within 48 hours.</p></div></li>
-    </ol>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="contact">
-    <div class="reveal">
-      <div class="label">Contact</div><div class="gold-line"></div>
-      <h2>Got a learning problem? <em>Let's solve it.</em></h2>
-      <p>Hiring for a learning role, or need help closing a gap in your school or product? Send me a note and I'll reply within two working days.</p>
-    </div>
-    <div class="links reveal">
-      <a class="link" href="mailto:chisomruth07@gmail.com?subject=Hello%20Ruth">
-        <div class="link-icon" aria-hidden="true">@</div>
-        <div><div class="link-label">Email</div><div class="link-value">chisomruth07@gmail.com</div></div>
-      </a>
-      <a class="link" href="https://linkedin.com/in/ruth-ayogu" target="_blank" rel="noopener">
-        <div class="link-icon" aria-hidden="true">in</div>
-        <div><div class="link-label">LinkedIn</div><div class="link-value">linkedin.com/in/ruth-ayogu</div></div>
-      </a>
-      <a class="link" href="https://github.com/Chisom-07" target="_blank" rel="noopener">
-        <div class="link-icon" aria-hidden="true">GH</div>
-        <div><div class="link-label">GitHub</div><div class="link-value">github.com/Chisom-07</div></div>
-      </a>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer>
-  <div>© 2026 <span>Ruth Ayogu</span> · Learning Specialist</div>
-  <a href="#hero">Back to top ↑</a>
-</footer>
 
 <script>
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-const burger=document.getElementById('burger'),mnav=document.getElementById('mnav');
-function setMenu(o){mnav.classList.toggle('open',o);burger.setAttribute('aria-expanded',o)}
-burger.addEventListener('click',()=>setMenu(!mnav.classList.contains('open')));
-mnav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
-addEventListener('scroll',()=>{document.getElementById('nav').style.borderBottomColor=scrollY>40?'rgba(201,168,76,.25)':''});
+const expItems = document.querySelectorAll('.exp-item');
+expItems.forEach(item => {
+  const btn = item.querySelector('.exp-trigger');
+  btn.addEventListener('click', () => {
+    const willOpen = !item.classList.contains('open');
+    expItems.forEach(i => {
+      i.classList.remove('open');
+      i.querySelector('.exp-trigger').setAttribute('aria-expanded', 'false');
+    });
+    if (willOpen) {
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded', 'true');
+    }
+  });
+});
+
+const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('.deck-group').forEach(group => {
+  const stage = group.querySelector('.deck-stage');
+  const counter = group.querySelector('.deck-counter');
+  const nextBtn = group.querySelector('.deck-next');
+  let cards = Array.from(stage.querySelectorAll('.deck-card'));
+  const total = cards.length;
+  if (total < 2) { nextBtn.hidden = true; group.querySelector('.deck-hint').textContent = ''; stage.style.touchAction = 'auto'; cards.forEach(c => { c.style.cursor = 'default'; }); return; }
+  let currentIndex = 0;
+  let animating = false;
+
+  function renderStack() {
+    cards.forEach((card, idx) => {
+      card.classList.remove('fly-out');
+      card.setAttribute('data-pos', idx < 3 ? String(idx) : 'hidden');
+    });
+    counter.textContent = `${(currentIndex % total) + 1} / ${total}`;
+  }
+
+  function advanceDeck() {
+    if (animating) return;
+    const topCard = cards[0];
+    currentIndex = (currentIndex + 1) % total;
+    if (prefersReduced) { cards.push(cards.shift()); renderStack(); return; }
+    animating = true;
+    topCard.classList.add('fly-out');
+    setTimeout(() => { cards.push(cards.shift()); renderStack(); animating = false; }, 260);
+  }
+
+  stage.addEventListener('click', e => { if (!e.target.closest('.card-verify')) advanceDeck(); });
+  nextBtn.addEventListener('click', advanceDeck);
+
+  let startX = 0;
+  stage.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
+  stage.addEventListener('touchend', e => {
+    if (Math.abs(e.changedTouches[0].clientX - startX) > 36 && !e.target.closest('.card-verify')) advanceDeck();
+  }, { passive: true });
+
+  renderStack();
+});
+</script>
+
+  <footer class="footer" id="contact">
+    <div>
+      <div class="footer-thanks">thanks for stopping by.</div>
+      <div class="footer-sig">Ruth Ayogu</div>
+      <a href="mailto:chisomruth07@gmail.com?subject=Hello%20Ruth" class="footer-msg">send me a quick message ↗</a>
+      <div class="footer-meta">Lagos, Nigeria · © 2026 Ruth Ayogu</div>
+    </div>
+    <div class="footer-right">
+      <div class="footer-icons">
+        <a href="https://github.com/Chisom-07" target="_blank" rel="noopener" class="icon-btn" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/ruth-ayogu" target="_blank" rel="noopener" class="icon-btn" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="mailto:chisomruth07@gmail.com" class="icon-btn" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+        <a href="ruth-ayogu-learning-specialist-cv.pdf" class="icon-btn" aria-label="Download CV" title="Download CV" download>
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </a>
+      </div>
+      <div class="clock-pill" id="lagosClock">--:--:-- WAT</div>
+      <div class="avail-live">available for work</div>
+    </div>
+  </footer>
+</div>
+
+
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate viewer">
+  <button type="button" class="lb-close" id="lbClose" aria-label="Close certificate viewer">✕</button>
+  <img id="lbImg" src="" alt="" />
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<div class="cmd-backdrop" id="cmdBackdrop" role="dialog" aria-modal="true" aria-label="Quick search">
+  <div class="cmd-modal">
+    <div class="cmd-input-wrap">
+      <span style="color:var(--accent);font-family:'JetBrains Mono',monospace;">/</span>
+      <input type="text" class="cmd-input" id="cmdInput" placeholder="Search projects, about me, case study, tools..." autocomplete="off" />
+      <button type="button" id="closeCmd" style="font-size:0.75rem;color:var(--text-faint);">ESC</button>
+    </div>
+    <div class="cmd-results" id="cmdResults"></div>
+  </div>
+</div>
+
+<script>
+const root = document.documentElement;
+const themeToggle = document.getElementById('themeToggle');
+const themeIcon = document.getElementById('themeIcon');
+function applyTheme(t) {
+  root.setAttribute('data-theme', t);
+  if (themeIcon) themeIcon.textContent = t === 'dark' ? '☀' : '☾';
+  localStorage.setItem('ruth-theme', t);
+  if (typeof drawAllCharts === 'function') drawAllCharts();
+}
+applyTheme(localStorage.getItem('ruth-theme') || 'dark');
+if (themeToggle) {
+  themeToggle.addEventListener('click', () => applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'));
+}
+
+const devPill = document.getElementById('devPill');
+const devDot = document.getElementById('devDot');
+if (devPill && devDot) {
+  if (localStorage.getItem('dev-pill-seen') === '1') { devDot.classList.add('seen'); devPill.classList.remove('nudge'); }
+  devPill.addEventListener('click', () => { devDot.classList.add('seen'); devPill.classList.remove('nudge'); try { localStorage.setItem('dev-pill-seen', '1'); } catch (e) {} });
+}
+
+function updateClock() {
+  const el = document.getElementById('lagosClock');
+  if (!el) return;
+  const fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Lagos', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true }).format(new Date()).toUpperCase();
+  el.textContent = `${fmt} WAT`;
+}
+updateClock();
+setInterval(updateClock, 1000);
+
+const searchItems = [
+  { label: 'Home — Ruth Ayogu Portfolio', tag: 'Page', url: 'index.html' },
+  { label: 'Projects & Case Studies Showcase', tag: 'Page', url: 'projects.html' },
+  { label: 'About Me — Profile, Schema & Off the Clock', tag: 'Page', url: 'about.html' },
+  { label: 'Full Case Study: Learner Performance & Intervention Dashboard', tag: 'Case Study', url: 'case-study.html' },
+  { label: 'Download Excel Dashboard (.xlsx)', tag: 'File', url: 'learner-performance-analysis-and-intervention-dashboard.xlsx' },
+  { label: 'Plant Power: The Photosynthesis Mystery (Genially)', tag: 'eLearning', url: 'https://view.genially.com/6aa2ad438f9ca5588d12010a' },
+  { label: 'LearnAid — AI Course Generator', tag: 'EdTech Tool', url: 'https://learnaid.lovable.app' },
+  { label: 'LearnQuest — Learning Management System', tag: 'LMS Tool', url: 'https://learnquest.odiuko.ng' },
+  { label: 'Switch to Developer Portfolio ↗', tag: 'External', url: 'https://chisom-07.github.io' },
+  { label: 'Email Ruth (chisomruth07@gmail.com)', tag: 'Contact', url: 'mailto:chisomruth07@gmail.com' },
+  { label: 'LinkedIn Profile', tag: 'Contact', url: 'https://linkedin.com/in/ruth-ayogu' },
+  { label: 'GitHub (@Chisom-07)', tag: 'Contact', url: 'https://github.com/Chisom-07' }
+];
+
+const cmdBackdrop = document.getElementById('cmdBackdrop');
+const cmdInput = document.getElementById('cmdInput');
+const cmdResults = document.getElementById('cmdResults');
+
+function renderCmd(q = '') {
+  const term = q.trim().toLowerCase();
+  const filtered = searchItems.filter(i => i.label.toLowerCase().includes(term) || i.tag.toLowerCase().includes(term));
+  cmdResults.innerHTML = filtered.length
+    ? filtered.map(i => `<a href="${i.url}" ${i.url.startsWith('http') ? 'target="_blank" rel="noopener"' : ''} class="cmd-item">${i.label}<span>${i.tag}</span></a>`).join('')
+    : '<div class="cmd-item" style="color:var(--text-faint);">No matching items found.</div>';
+}
+
+function openPalette() { cmdBackdrop.classList.add('open'); cmdInput.value = ''; renderCmd(); setTimeout(() => cmdInput.focus(), 30); }
+function closePalette() { cmdBackdrop.classList.remove('open'); }
+
+document.getElementById('openCmd').addEventListener('click', openPalette);
+document.getElementById('closeCmd').addEventListener('click', closePalette);
+cmdBackdrop.addEventListener('click', e => { if (e.target === cmdBackdrop) closePalette(); });
+cmdResults.addEventListener('click', e => { if (e.target.closest('.cmd-item')) closePalette(); });
+cmdInput.addEventListener('input', e => renderCmd(e.target.value));
+document.addEventListener('keydown', e => {
+  if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); cmdBackdrop.classList.contains('open') ? closePalette() : openPalette(); }
+  else if (e.key === 'Escape' && cmdBackdrop.classList.contains('open')) closePalette();
+});
+
+const progressBar = document.getElementById('progress');
+let progressTick = false;
+function updateProgress() {
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  progressBar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, window.scrollY / max) : 0) + ')';
+  progressTick = false;
+}
+window.addEventListener('scroll', () => { if (!progressTick) { progressTick = true; requestAnimationFrame(updateProgress); } }, { passive: true });
+window.addEventListener('resize', updateProgress);
+updateProgress();
+
+/* certificate viewer + copy credential ID */
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbCap = document.getElementById('lbCap');
+let lbReturn = null;
+function openCert(btn) {
+  lbReturn = btn;
+  lbImg.src = btn.dataset.full;
+  lbImg.alt = btn.dataset.title;
+  lbCap.innerHTML = '';
+  const b = document.createElement('b'); b.textContent = btn.dataset.title;
+  const m = document.createElement('span'); m.textContent = btn.dataset.meta;
+  lbCap.append(b, m);
+  if (btn.dataset.code) {
+    const c = document.createElement('span'); c.textContent = 'Verification code: ' + btn.dataset.code; lbCap.append(c);
+  }
+  if (btn.dataset.verify) {
+    const a = document.createElement('a');
+    a.href = btn.dataset.verify; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Verify ↗';
+    lbCap.append(a);
+  }
+  lb.classList.add('open');
+  document.getElementById('lbClose').focus();
+}
+function closeCert() { lb.classList.remove('open'); if (lbReturn) lbReturn.focus(); }
+document.querySelectorAll('.cert-open').forEach(btn => btn.addEventListener('click', e => { e.stopPropagation(); openCert(btn); }));
+document.getElementById('lbClose').addEventListener('click', closeCert);
+lb.addEventListener('click', e => { if (e.target === lb) closeCert(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.classList.contains('open')) closeCert(); });
+document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', () => {
+  const original = btn.textContent;
+  const done = () => { btn.textContent = 'Copied ✓'; setTimeout(() => { btn.textContent = original; }, 1600); };
+  if (navigator.clipboard) { navigator.clipboard.writeText(btn.dataset.copy).then(done, () => {}); }
+}));
 </script>
 </body>
 </html>
